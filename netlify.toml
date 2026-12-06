@@ -33,3 +33,15 @@
   for = "/thank-you.html"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
+
+[[redirects]]
+  from = "/gia-su-quan-12-an-phu-dong"
+  to = "/gia-su-an-phu-dong/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/gia-su-quan-12-an-phu-dong/*"
+  to = "/gia-su-an-phu-dong/"
+  status = 301
+  force = true
