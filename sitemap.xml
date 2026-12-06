@@ -60,4 +60,28 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://giasu10.netlify.app/kien-thuc/hoc-gia-su-online-1-kem-1-hay-nhom-nho/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://giasu10.netlify.app/kien-thuc/tong-hop-cong-thuc-hoa-hoc-on-thi-thpt-quoc-gia/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://giasu10.netlify.app/kien-thuc/dau-hieu-hoc-sinh-hong-kien-thuc-mon-hoa/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://giasu10.netlify.app/kien-thuc/kinh-nghiem-phan-bo-thoi-gian-lam-bai-thi-mon-hoa/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
