@@ -491,6 +491,59 @@
       font-size: .95rem;
     }
 
+    .course-link {
+      display: inline-block;
+      margin-top: 14px;
+      color: var(--teal);
+      font-weight: 800;
+      font-size: .94rem;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .course-link:hover {
+      color: var(--teal-dark);
+    }
+
+    .article-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .article-card {
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--paper);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .article-card h3 {
+      margin: 8px 0 6px;
+      font-size: 1.14rem;
+      line-height: 1.3;
+    }
+
+    .article-card p {
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .footer-links a:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+
     .band {
       background: var(--soft);
     }
@@ -777,6 +830,7 @@
 
       .quick-grid,
       .course-grid,
+      .article-grid,
       .testimonials,
       .faq-grid,
       .section-head,
@@ -856,6 +910,8 @@
       <nav class="nav-links" aria-label="Điều hướng chính">
         <a href="#khoa-hoc">Khóa học</a>
         <a href="#lich-hoc">Hình thức học</a>
+        <a href="/gia-su-quan-12-an-phu-dong/">Khu vực Q.12</a>
+        <a href="/kien-thuc/">Kiến thức</a>
         <a href="#faq">Hỏi đáp</a>
         <a href="#dang-ky">Đăng ký</a>
       </nav>
@@ -864,6 +920,8 @@
         <nav class="mobile-nav-menu" aria-label="Điều hướng di động">
           <a href="#khoa-hoc">Khóa học</a>
           <a href="#lich-hoc">Hình thức học</a>
+          <a href="/gia-su-quan-12-an-phu-dong/">Khu vực Q.12</a>
+          <a href="/kien-thuc/">Kiến thức</a>
           <a href="#faq">Hỏi đáp</a>
           <a href="#dang-ky">Đăng ký</a>
         </nav>
@@ -926,6 +984,7 @@
               <span>Củng cố kiến thức trên lớp</span>
               <span>Ôn kiểm tra định kỳ</span>
               <span>Hỗ trợ phần kiến thức còn yếu</span>
+              <a class="course-link" href="/gia-su-khoa-hoc-tu-nhien/">Xem chi tiết lớp KHTN →</a>
             </div>
           </article>
 
@@ -939,6 +998,7 @@
               <span>Lấy lại kiến thức căn bản</span>
               <span>Bám sát chương trình học</span>
               <span>Ôn thi và nâng cao</span>
+              <a class="course-link" href="/gia-su-hoa-hoc/">Xem chi tiết lớp Hóa học →</a>
             </div>
           </article>
 
@@ -952,6 +1012,7 @@
               <span>Ôn tập theo chuyên đề</span>
               <span>Chữa lỗi sai thường gặp</span>
               <span>Luyện đề tổng hợp</span>
+              <a class="course-link" href="/luyen-thi-dai-hoc-mon-hoa/">Xem chi tiết Luyện thi ĐH →</a>
             </div>
           </article>
         </div>
@@ -1067,7 +1128,53 @@
       </div>
     </section>
 
-    <section id="faq">
+    <section id="kien-thuc">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Kiến thức &amp; lộ trình tự học</p>
+            <h2>Cẩm nang học tốt Hóa học, KHTN &amp; ôn thi đại học.</h2>
+          </div>
+          <p>Các bài hướng dẫn thực tế giúp học sinh lớp 6–12 lấy lại gốc nhanh và tối ưu điểm thi. <a class="course-link" href="/kien-thuc/">Xem tất cả bài viết →</a></p>
+        </div>
+        <div class="article-grid">
+          <article class="article-card">
+            <div>
+              <span class="tag">Hóa học THPT</span>
+              <h3><a href="/kien-thuc/lay-lai-goc-hoa-hoc-cap-3/">Cách lấy lại gốc Hóa học lớp 10–11 trong 4 tuần</a></h3>
+              <p>Kế hoạch từng tuần củng cố hóa trị, công thức mol, cân bằng phương trình và bài tập cơ bản.</p>
+            </div>
+            <a class="course-link" href="/kien-thuc/lay-lai-goc-hoa-hoc-cap-3/">Đọc hướng dẫn →</a>
+          </article>
+          <article class="article-card">
+            <div>
+              <span class="tag">Luyện thi ĐH</span>
+              <h3><a href="/kien-thuc/lo-trinh-on-thi-khoi-d07-toan-hoa-anh/">Lộ trình ôn thi khối D07 (Toán – Hóa – Anh) đạt 24+ điểm</a></h3>
+              <p>Cách phân bổ thời gian ôn chuyên đề Hóa song song với Toán và Tiếng Anh cho học sinh lớp 12.</p>
+            </div>
+            <a class="course-link" href="/kien-thuc/lo-trinh-on-thi-khoi-d07-toan-hoa-anh/">Đọc hướng dẫn →</a>
+          </article>
+          <article class="article-card">
+            <div>
+              <span class="tag">Kỹ năng tự học</span>
+              <h3><a href="/kien-thuc/app-tu-hoc-cho-hoc-sinh-cap-2-cap-3/">Top công cụ &amp; ứng dụng tự học tại nhà cho học sinh cấp 2–3</a></h3>
+              <p>Bộ công cụ học tập gọn nhẹ giúp học sinh tự ôn môn Tự nhiên và Tiếng Anh hiệu quả mỗi tối.</p>
+            </div>
+            <a class="course-link" href="/kien-thuc/app-tu-hoc-cho-hoc-sinh-cap-2-cap-3/">Đọc hướng dẫn →</a>
+          </article>
+          <article class="article-card">
+            <div>
+              <span class="tag">KHTN lớp 6-9</span>
+              <h3><a href="/kien-thuc/khoa-hoc-tu-nhien-chuong-trinh-moi-lop-6-9/">Khoa học tự nhiên lớp 6–9 CT mới: Phụ huynh cần lưu ý gì?</a></h3>
+              <p>Hiểu rõ 3 mạch kiến thức tích hợp GDPT 2018 và dấu hiệu sớm khi con cần người kèm sát.</p>
+            </div>
+            <a class="course-link" href="/kien-thuc/khoa-hoc-tu-nhien-chuong-trinh-moi-lop-6-9/">Đọc hướng dẫn →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="band">
       <div class="container">
         <div class="section-head">
           <div>
@@ -1162,7 +1269,13 @@
   <footer class="footer">
     <div class="container">
       <span>© Trung tâm gia sư Điểm Mười - An Phú Đông. Cô Thư — 0398 388 615.</span>
-      <span>Hóa học • Khoa học tự nhiên • Luyện thi đại học</span>
+      <nav class="footer-links" aria-label="Liên kết chương trình">
+        <a href="/gia-su-hoa-hoc/">Hóa học 10-12</a>
+        <a href="/gia-su-khoa-hoc-tu-nhien/">KHTN 6-9</a>
+        <a href="/luyen-thi-dai-hoc-mon-hoa/">Luyện thi ĐH</a>
+        <a href="/gia-su-quan-12-an-phu-dong/">Gia sư Q.12</a>
+        <a href="/kien-thuc/">Kiến thức</a>
+      </nav>
     </div>
   </footer>
 </body>
